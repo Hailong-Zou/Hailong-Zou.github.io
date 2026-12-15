@@ -48,7 +48,7 @@
     - label: "arXiv"
       url: "https://arxiv.org/abs/2603.07962"
   show_on_home: true
-  home_order: 5
+  home_order: 6
 
 - id: echocache
   category: conference
@@ -64,7 +64,7 @@
     - label: "arXiv"
       url: "https://arxiv.org/abs/2608.02474"
   show_on_home: true
-  home_order: 3
+  home_order: 4
 
 - id: moeca
   category: conference
@@ -80,7 +80,25 @@
     - label: "arXiv"
       url: "https://arxiv.org/abs/2606.15615"
   show_on_home: true
-  home_order: 4
+  home_order: 5
+
+- id: full-duplex
+  category: preprint
+  venue: "arXiv"
+  year: "2026"
+  title: "Enabling Real-Time Full-Duplex Omni-Modal Inference on Smartphones"
+  url: "https://arxiv.org/abs/2612.21977"
+  authors: ["Hailong Zou", "Kaiwen Lin", "Maoliang Li", "Taohong Han", "Jiayu Chen", "Zihao Zheng", "Jiawei Yang", "Haoze Chi", "Xiang Chen"]
+  citation_html: "<em>arXiv preprint</em>, 2026."
+  citation_inline: true
+  compact: true
+  links:
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2612.21977"
+    - label: "Code"
+      url: "https://github.com/Hailong-Zou/llama.cpp-omni-smartphone"
+  show_on_home: true
+  home_order: 0
 
 - id: mixmomo
   category: preprint
@@ -96,7 +114,7 @@
     - label: "arXiv"
       url: "https://arxiv.org/abs/2611.33981"
   show_on_home: true
-  home_order: 0
+  home_order: 1
 
 - id: bigmomo
   category: preprint
@@ -112,7 +130,7 @@
     - label: "arXiv"
       url: "https://arxiv.org/abs/2609.14643"
   show_on_home: true
-  home_order: 1
+  home_order: 2
 
 - id: ecoframe
   category: preprint
@@ -128,7 +146,7 @@
     - label: "arXiv"
       url: "https://arxiv.org/abs/2608.03918"
   show_on_home: true
-  home_order: 2
+  home_order: 3
 
 - id: rapid
   category: preprint

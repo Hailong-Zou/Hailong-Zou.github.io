@@ -3,7 +3,7 @@ permalink: /
 lang: en
 title: ""
 excerpt: "Hailong Zou is a Ph.D. Student at Peking University working on efficient AI systems, on-device and edge AI, and hardware-software co-design for foundation-model inference."
-last_modified_at: 2026-11-26
+last_modified_at: 2026-12-15
 author_profile: true
 redirect_from:
   - /about/
@@ -52,13 +52,31 @@ redirect_from:
 
 <div class="research-grid">
   <article class="research-card">
+    <a class="research-figure" href="/images/research/full-duplex-overview.svg" target="_blank" rel="noopener" aria-label="View the full-duplex inference architecture in full size" data-i18n-aria-label="selected.fullDuplex.figureLink">
+      <img src="/images/research/full-duplex-overview.svg" width="528" height="337" loading="lazy" decoding="async" alt="Snapdragon 8 Elite CPU and NPU tasks for continuous audio and video input, language generation, and streaming speech" data-i18n-alt="selected.fullDuplex.figureAlt">
+    </a>
+    <span class="research-label" data-i18n="selected.fullDuplex.label">On-device AI</span>
+    <h3 data-i18n="selected.fullDuplex.title">Full-Duplex Inference</h3>
+    <p data-i18n="selected.fullDuplex.description">MiniCPM-o 4.5 uses sparse vision encoding for full-duplex chat on Snapdragon 8 Elite.</p>
+    <p class="research-result"><strong>28.8%</strong> <span data-i18n="selected.fullDuplex.metric">lower CPU decode latency</span></p>
+    <p class="research-baseline" data-i18n="selected.fullDuplex.baseline">vs. concurrent full vision encoding</p>
+    <p class="research-links">
+      <a href="https://arxiv.org/abs/2612.21977" aria-label="Full-duplex inference paper on arXiv" data-i18n-aria-label="selected.fullDuplex.paperLink"><span data-i18n="common.paper">Paper</span></a>
+      <a href="https://github.com/Hailong-Zou/llama.cpp-omni-smartphone" aria-label="Full-duplex inference code on GitHub" data-i18n-aria-label="selected.fullDuplex.codeLink"><span data-i18n="common.code">Code</span></a>
+    </p>
+  </article>
+  <article class="research-card">
     <a class="research-figure" href="/images/research/mixmomo-overview.png" target="_blank" rel="noopener" aria-label="View the MixMoMo overview figure in full size" data-i18n-aria-label="selected.mixmomo.figureLink">
       <img src="/images/research/mixmomo-overview.png" width="757" height="284" loading="lazy" decoding="async" alt="MixMoMo overview: precision assignment, GPU–NPU expert allocation, and parallel dequantization" data-i18n-alt="selected.mixmomo.figureAlt">
     </a>
     <span class="research-label" data-i18n="selected.mixmomo.label">Hardware-Software Co-Design</span>
     <h3>MixMoMo</h3>
-    <p data-i18n="selected.mixmomo.description">Mixed-precision GPU–NPU execution for mobile MoE models. Achieves 3.72× average decoding speedup over uniform Q4_0 quantization.</p>
-    <p class="research-links"><a href="https://arxiv.org/abs/2611.33981" aria-label="MixMoMo paper on arXiv"><span data-i18n="common.paper">Paper</span></a></p>
+    <p data-i18n="selected.mixmomo.description">MixMoMo balances mixed-precision MoE workloads across a phone’s GPU and NPU.</p>
+    <p class="research-result"><strong>3.72×</strong> <span data-i18n="selected.mixmomo.metric">mean decoding speedup</span></p>
+    <p class="research-baseline" data-i18n="selected.mixmomo.baseline">vs. uniform Q4_0 quantization</p>
+    <p class="research-links">
+      <a href="https://arxiv.org/abs/2611.33981" aria-label="MixMoMo paper on arXiv" data-i18n-aria-label="selected.mixmomo.paperLink"><span data-i18n="common.paper">Paper</span></a>
+    </p>
   </article>
   <article class="research-card">
     <a class="research-figure" href="/images/research/bigmomo-overview.png" target="_blank" rel="noopener" aria-label="View the BigMoMo overview figure in full size" data-i18n-aria-label="selected.bigmomo.figureLink">
@@ -66,8 +84,12 @@ redirect_from:
     </a>
     <span class="research-label" data-i18n="selected.bigmomo.label">On-device AI</span>
     <h3>BigMoMo</h3>
-    <p data-i18n="selected.bigmomo.description">Speculative decoding and expert reuse enable mobile MoE inference up to 80B parameters. Achieves 4.83× average decoding speedup over on-demand offloading.</p>
-    <p class="research-links"><a href="https://arxiv.org/abs/2609.14643" aria-label="BigMoMo paper on arXiv"><span data-i18n="common.paper">Paper</span></a></p>
+    <p data-i18n="selected.bigmomo.description">BigMoMo reuses expert weights during speculative decoding for MoE models up to 80B.</p>
+    <p class="research-result"><strong>4.83×</strong> <span data-i18n="selected.bigmomo.metric">mean decoding speedup</span></p>
+    <p class="research-baseline" data-i18n="selected.bigmomo.baseline">vs. on-demand offloading</p>
+    <p class="research-links">
+      <a href="https://arxiv.org/abs/2609.14643" aria-label="BigMoMo paper on arXiv" data-i18n-aria-label="selected.bigmomo.paperLink"><span data-i18n="common.paper">Paper</span></a>
+    </p>
   </article>
 </div>
 

@@ -612,6 +612,17 @@ html[lang="zh-CN"] .page__content > h3 {
     border-top: 3px solid var(--hz-accent);
 }
 
+/* Share image, label, title, summary, result, baseline and link rows across cards. */
+@supports (grid-template-rows: subgrid) {
+    .research-card {
+        display: grid;
+        grid-row: span 7;
+        grid-template-rows: subgrid;
+        grid-template-columns: minmax(0, 1fr);
+        row-gap: 0;
+    }
+}
+
 .research-card h3 {
     margin: .65rem 0 .55rem;
     color: var(--hz-ink);
@@ -620,6 +631,8 @@ html[lang="zh-CN"] .page__content > h3 {
 
 .research-figure {
     display: flex;
+    width: 100%;
+    align-self: center;
     align-items: center;
     justify-content: center;
     aspect-ratio: 2 / 1;
@@ -653,6 +666,35 @@ html[lang="zh-CN"] .page__content > h3 {
     margin: 0;
     color: #596273;
     line-height: 1.65;
+    text-wrap: pretty;
+}
+
+.research-card .research-result {
+    display: flex;
+    align-items: baseline;
+    gap: .45rem;
+    margin-top: .85rem;
+    padding-top: .8rem;
+    border-top: 1px solid var(--hz-line);
+    color: var(--hz-ink);
+    font-size: .84rem;
+    font-weight: 600;
+    line-height: 1.35;
+}
+
+.research-result strong {
+    flex: 0 0 3.9rem;
+    color: var(--hz-accent);
+    font-size: 1.2rem;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.25;
+}
+
+.research-card .research-baseline {
+    margin-top: .25rem;
+    color: var(--hz-muted);
+    font-size: .85rem;
+    line-height: 1.45;
 }
 
 .research-label {
@@ -674,6 +716,7 @@ html[lang="zh-CN"] .page__content > h3 {
     display: inline-flex;
     align-items: center;
     justify-content: center;
+    min-width: 4.15rem;
     min-height: 2.4rem;
     padding: .3rem .68rem;
     border: 1px solid rgba(122, 23, 52, .16);

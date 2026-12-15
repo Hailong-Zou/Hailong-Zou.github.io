@@ -58,8 +58,6 @@ redirect_from:
     <span class="research-label" data-i18n="selected.fullDuplex.label">On-device AI</span>
     <h3 data-i18n="selected.fullDuplex.title">Full-Duplex Inference</h3>
     <p data-i18n="selected.fullDuplex.description">MiniCPM-o 4.5 uses sparse vision encoding for full-duplex chat on Snapdragon 8 Elite.</p>
-    <p class="research-result"><strong>28.8%</strong> <span data-i18n="selected.fullDuplex.metric">lower CPU decode latency</span></p>
-    <p class="research-baseline" data-i18n="selected.fullDuplex.baseline">vs. concurrent full vision encoding</p>
     <p class="research-links">
       <a href="https://arxiv.org/abs/2612.21977" aria-label="Full-duplex inference paper on arXiv" data-i18n-aria-label="selected.fullDuplex.paperLink"><span data-i18n="common.paper">Paper</span></a>
       <a href="https://github.com/Hailong-Zou/llama.cpp-omni-smartphone" aria-label="Full-duplex inference code on GitHub" data-i18n-aria-label="selected.fullDuplex.codeLink"><span data-i18n="common.code">Code</span></a>
@@ -72,8 +70,6 @@ redirect_from:
     <span class="research-label" data-i18n="selected.mixmomo.label">Hardware-Software Co-Design</span>
     <h3>MixMoMo</h3>
     <p data-i18n="selected.mixmomo.description">MixMoMo balances mixed-precision MoE workloads across a phone’s GPU and NPU.</p>
-    <p class="research-result"><strong>3.72×</strong> <span data-i18n="selected.mixmomo.metric">mean decoding speedup</span></p>
-    <p class="research-baseline" data-i18n="selected.mixmomo.baseline">vs. uniform Q4_0 quantization</p>
     <p class="research-links">
       <a href="https://arxiv.org/abs/2611.33981" aria-label="MixMoMo paper on arXiv" data-i18n-aria-label="selected.mixmomo.paperLink"><span data-i18n="common.paper">Paper</span></a>
     </p>
@@ -85,8 +81,6 @@ redirect_from:
     <span class="research-label" data-i18n="selected.bigmomo.label">On-device AI</span>
     <h3>BigMoMo</h3>
     <p data-i18n="selected.bigmomo.description">BigMoMo reuses expert weights during speculative decoding for MoE models up to 80B.</p>
-    <p class="research-result"><strong>4.83×</strong> <span data-i18n="selected.bigmomo.metric">mean decoding speedup</span></p>
-    <p class="research-baseline" data-i18n="selected.bigmomo.baseline">vs. on-demand offloading</p>
     <p class="research-links">
       <a href="https://arxiv.org/abs/2609.14643" aria-label="BigMoMo paper on arXiv" data-i18n-aria-label="selected.bigmomo.paperLink"><span data-i18n="common.paper">Paper</span></a>
     </p>

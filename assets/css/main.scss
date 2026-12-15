@@ -612,11 +612,11 @@ html[lang="zh-CN"] .page__content > h3 {
     border-top: 3px solid var(--hz-accent);
 }
 
-/* Share image, label, title, summary, result, baseline and link rows across cards. */
+/* Share image, label, title, summary and link rows across cards. */
 @supports (grid-template-rows: subgrid) {
     .research-card {
         display: grid;
-        grid-row: span 7;
+        grid-row: span 5;
         grid-template-rows: subgrid;
         grid-template-columns: minmax(0, 1fr);
         row-gap: 0;
@@ -667,34 +667,6 @@ html[lang="zh-CN"] .page__content > h3 {
     color: #596273;
     line-height: 1.65;
     text-wrap: pretty;
-}
-
-.research-card .research-result {
-    display: flex;
-    align-items: baseline;
-    gap: .45rem;
-    margin-top: .85rem;
-    padding-top: .8rem;
-    border-top: 1px solid var(--hz-line);
-    color: var(--hz-ink);
-    font-size: .84rem;
-    font-weight: 600;
-    line-height: 1.35;
-}
-
-.research-result strong {
-    flex: 0 0 3.9rem;
-    color: var(--hz-accent);
-    font-size: 1.2rem;
-    font-variant-numeric: tabular-nums;
-    line-height: 1.25;
-}
-
-.research-card .research-baseline {
-    margin-top: .25rem;
-    color: var(--hz-muted);
-    font-size: .85rem;
-    line-height: 1.45;
 }
 
 .research-label {

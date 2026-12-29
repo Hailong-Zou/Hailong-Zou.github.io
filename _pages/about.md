@@ -3,7 +3,7 @@ permalink: /
 lang: en
 title: ""
 excerpt: "Hailong Zou is a Ph.D. Student at Peking University working on efficient AI systems, on-device and edge AI, and hardware-software co-design for foundation-model inference."
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-29
 author_profile: true
 redirect_from:
   - /about/
@@ -52,8 +52,21 @@ redirect_from:
 
 <div class="research-grid">
   <article class="research-card">
-    <a class="research-figure" href="/images/research/full-duplex-overview.svg" target="_blank" rel="noopener" aria-label="View the full-duplex inference architecture in full size" data-i18n-aria-label="selected.fullDuplex.figureLink">
-      <img src="/images/research/full-duplex-overview.svg" width="528" height="337" loading="lazy" decoding="async" alt="Snapdragon 8 Elite CPU and NPU tasks for continuous audio and video input, language generation, and streaming speech" data-i18n-alt="selected.fullDuplex.figureAlt">
+    <a class="research-figure" href="/images/research/loop-xpu-overview.png" target="_blank" rel="noopener" aria-label="View the Loop.xpu architecture in full size" data-i18n-aria-label="selected.loopXpu.figureLink">
+      <img src="/images/research/loop-xpu-overview.png" width="3360" height="1307" loading="lazy" decoding="async" alt="Loop.xpu architecture showing CPU draft selection, cross-loop NPU batching and GPU key-value pruning" data-i18n-alt="selected.loopXpu.figureAlt">
+    </a>
+    <span class="research-label" data-i18n="selected.loopXpu.label">Efficient AI Systems</span>
+    <h3>Loop.xpu</h3>
+    <p data-i18n="selected.loopXpu.description">Loop.xpu batches tokens from different loops to speed up decoding on a phone’s NPU.</p>
+    <p class="research-links">
+      <a href="https://arxiv.org/abs/2612.32117" aria-label="Loop.xpu paper on arXiv" data-i18n-aria-label="selected.loopXpu.paperLink"><span data-i18n="common.paper">Paper</span></a>
+    </p>
+  </article>
+  <article class="research-card">
+    <a class="research-figure research-demo" href="/assets/video/full-duplex.mp4" aria-haspopup="dialog" aria-controls="full-duplex-demo" aria-label="Play the full-duplex inference demo, 1 minute 23 seconds" data-i18n-aria-label="selected.fullDuplex.play">
+      <img src="/images/research/full-duplex-demo.jpg" width="720" height="362" loading="lazy" decoding="async" alt="">
+      <i class="fas fa-play" aria-hidden="true"></i>
+      <span aria-hidden="true">1:23</span>
     </a>
     <span class="research-label" data-i18n="selected.fullDuplex.label">On-device AI</span>
     <h3 data-i18n="selected.fullDuplex.title">Full-Duplex Inference</h3>
@@ -74,18 +87,15 @@ redirect_from:
       <a href="https://arxiv.org/abs/2611.33981" aria-label="MixMoMo paper on arXiv" data-i18n-aria-label="selected.mixmomo.paperLink"><span data-i18n="common.paper">Paper</span></a>
     </p>
   </article>
-  <article class="research-card">
-    <a class="research-figure" href="/images/research/bigmomo-overview.png" target="_blank" rel="noopener" aria-label="View the BigMoMo overview figure in full size" data-i18n-aria-label="selected.bigmomo.figureLink">
-      <img src="/images/research/bigmomo-overview.png" width="840" height="294" loading="lazy" decoding="async" alt="BigMoMo system overview: speculative verification, expert reuse, and overlapping weight transfers with NPU execution" data-i18n-alt="selected.bigmomo.figureAlt">
-    </a>
-    <span class="research-label" data-i18n="selected.bigmomo.label">On-device AI</span>
-    <h3>BigMoMo</h3>
-    <p data-i18n="selected.bigmomo.description">BigMoMo reuses expert weights during speculative decoding for MoE models up to 80B.</p>
-    <p class="research-links">
-      <a href="https://arxiv.org/abs/2609.14643" aria-label="BigMoMo paper on arXiv" data-i18n-aria-label="selected.bigmomo.paperLink"><span data-i18n="common.paper">Paper</span></a>
-    </p>
-  </article>
 </div>
+
+<dialog class="research-player" id="full-duplex-demo" aria-labelledby="demo-title">
+  <div class="demo-toolbar">
+    <a id="demo-title" href="https://github.com/Hailong-Zou/llama.cpp-omni-smartphone#demo" target="_blank" rel="noopener"><span data-i18n="selected.fullDuplex.demo">Full-Duplex Inference · GitHub Demo</span> <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+    <button type="button" aria-label="Close video" data-i18n-aria-label="selected.fullDuplex.close">&times;</button>
+  </div>
+  <video controls playsinline autofocus preload="none" poster="/images/research/full-duplex-demo.jpg" aria-labelledby="demo-title"></video>
+</dialog>
 
 <span class="anchor" id="publications"></span>
 

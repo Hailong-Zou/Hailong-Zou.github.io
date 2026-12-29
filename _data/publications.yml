@@ -82,6 +82,22 @@
   show_on_home: true
   home_order: 5
 
+- id: loop-xpu
+  category: preprint
+  venue: "arXiv"
+  year: "2026"
+  title: "Loop.xpu: Efficient Looped Language Model Inference on Heterogeneous Mobile SoCs"
+  url: "https://arxiv.org/abs/2612.32117"
+  authors: ["Hailong Zou", "Taohong Han", "Maoliang Li", "Yuze Lei", "Jiayu Chen", "Zihao Zheng", "Jiawei Yang", "Xiang Chen"]
+  citation_html: "<em>arXiv preprint</em>, 2026."
+  citation_inline: true
+  compact: true
+  links:
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2612.32117"
+  show_on_home: true
+  home_order: 0
+
 - id: full-duplex
   category: preprint
   venue: "arXiv"
@@ -98,7 +114,7 @@
     - label: "Code"
       url: "https://github.com/Hailong-Zou/llama.cpp-omni-smartphone"
   show_on_home: true
-  home_order: 0
+  home_order: 1
 
 - id: mixmomo
   category: preprint
@@ -114,7 +130,7 @@
     - label: "arXiv"
       url: "https://arxiv.org/abs/2611.33981"
   show_on_home: true
-  home_order: 1
+  home_order: 2
 
 - id: bigmomo
   category: preprint
@@ -129,8 +145,6 @@
   links:
     - label: "arXiv"
       url: "https://arxiv.org/abs/2609.14643"
-  show_on_home: true
-  home_order: 2
 
 - id: ecoframe
   category: preprint

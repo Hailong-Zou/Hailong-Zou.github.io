@@ -92,11 +92,17 @@
         "focus.codesign.description": "结合模型、编译器、运行时与体系结构的协同优化，面向 CPU、NPU 及各类异构加速平台提升系统效率。",
         "focus.edge.title": "端侧与边缘智能",
         "focus.edge.description": "研究端侧部署与端云协同，在真实的存储、内存、带宽和时延约束下提升人工智能系统的运行效率。",
+        "selected.loopXpu.label": "高效人工智能系统",
+        "selected.loopXpu.description": "Loop.xpu 在手机 NPU 上合并处理不同轮次的词元，加速循环语言模型解码。",
+        "selected.loopXpu.paperLink": "在 arXiv 查看 Loop.xpu 论文",
+        "selected.loopXpu.figureLink": "查看 Loop.xpu 系统架构原图",
+        "selected.loopXpu.figureAlt": "Loop.xpu 系统架构：CPU 筛选候选词元，NPU 跨轮次批处理，GPU 剪枝键值缓存",
         "selected.fullDuplex.label": "端侧智能",
         "selected.fullDuplex.title": "全双工推理",
         "selected.fullDuplex.description": "骁龙 8 至尊版上的 MiniCPM-o 4.5 通过稀疏视觉编码实现全双工对话。",
-        "selected.fullDuplex.figureLink": "查看全双工推理系统架构原图",
-        "selected.fullDuplex.figureAlt": "骁龙 8 至尊版上 CPU 与 NPU 在持续音视频感知、语言生成和流式语音合成中的任务分工",
+        "selected.fullDuplex.play": "播放全双工推理演示视频，时长 1 分 23 秒",
+        "selected.fullDuplex.demo": "全双工推理 · GitHub 演示",
+        "selected.fullDuplex.close": "关闭视频",
         "selected.fullDuplex.paperLink": "在 arXiv 查看全双工推理论文",
         "selected.fullDuplex.codeLink": "在 GitHub 查看全双工推理代码",
         "selected.mixmomo.label": "软硬件协同优化",
@@ -104,11 +110,6 @@
         "selected.mixmomo.paperLink": "在 arXiv 查看 MixMoMo 论文",
         "selected.mixmomo.figureLink": "查看 MixMoMo 系统概览原图",
         "selected.mixmomo.figureAlt": "MixMoMo 系统概览：精度分配、GPU–NPU 专家分配与并行反量化",
-        "selected.bigmomo.label": "端侧智能",
-        "selected.bigmomo.description": "BigMoMo 通过推测解码复用专家权重，支持手机端 80B MoE 模型推理。",
-        "selected.bigmomo.paperLink": "在 arXiv 查看 BigMoMo 论文",
-        "selected.bigmomo.figureLink": "查看 BigMoMo 系统概览原图",
-        "selected.bigmomo.figureAlt": "BigMoMo 系统概览：推测验证、专家权重复用及权重传输与 NPU 执行重叠",
         "common.paper": "论文",
         "common.code": "代码",
         "publications.pageKicker": "研究成果",
@@ -285,6 +286,28 @@
       /* English remains the no-storage fallback. */
     }
     setLanguage(initialLanguage, initialLanguage === "zh");
+  }());
+</script>
+
+<script>
+  (function () {
+    var trigger = document.querySelector('.research-demo');
+    var dialog = document.getElementById('full-duplex-demo');
+    if (!trigger || !dialog || !dialog.showModal) return;
+
+    var video = dialog.querySelector('video');
+    trigger.addEventListener('click', function (event) {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      dialog.showModal();
+      if (!video.src) video.src = trigger.href;
+      video.play().catch(function () { /* Native playback controls remain available. */ });
+    });
+    dialog.querySelector('button').addEventListener('click', function () { dialog.close(); });
+    dialog.addEventListener('click', function (event) {
+      if (event.target === dialog) dialog.close();
+    });
+    dialog.addEventListener('close', function () { video.pause(); });
   }());
 </script>
 

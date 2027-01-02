@@ -213,6 +213,18 @@ redirect_from:
 
 <div class="photo-gallery">
   <figure class="photo-card">
+    <a href="/images/photography/taimiao-golden-light.jpg" title="Golden Light at Taimiao" data-i18n-title="photography.5.title">
+      <img src="/images/photography/taimiao-golden-light-preview.jpg" alt="Late sunlight on the golden roofs of Beijing’s Imperial Ancestral Temple across an empty stone courtyard" data-i18n-alt="photography.5.alt" width="960" height="538" loading="lazy" decoding="async">
+    </a>
+    <figcaption><strong data-i18n="photography.5.title">Golden Light at Taimiao</strong></figcaption>
+  </figure>
+  <figure class="photo-card">
+    <a href="/images/photography/taimiao-bronze-bells.jpg" title="Bronze Bells of Taimiao" data-i18n-title="photography.6.title">
+      <img src="/images/photography/taimiao-bronze-bells-preview.jpg" alt="Rows of bronze bells on red and gold stands before a painted dragon screen inside Taimiao" data-i18n-alt="photography.6.alt" width="960" height="540" loading="lazy" decoding="async">
+    </a>
+    <figcaption><strong data-i18n="photography.6.title">Bronze Bells of Taimiao</strong></figcaption>
+  </figure>
+  <figure class="photo-card">
     <a href="/images/photography/yan-yuan-sunset.jpg" title="Sunset over Yan Yuan" data-i18n-title="photography.1.title">
       <img src="/images/photography/yan-yuan-sunset.jpg" alt="Sunset over the Yan Yuan campus and Boya Pagoda" data-i18n-alt="photography.1.alt" width="2275" height="1280" loading="lazy" decoding="async">
     </a>
